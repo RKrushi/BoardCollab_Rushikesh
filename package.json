@@ -1,0 +1,13 @@
+{
+  "name": "boardcollab-root",
+  "version": "1.0.0",
+  "description": "BoardCollab Real-Time Collaborative Whiteboard - Root",
+  "scripts": {
+    "postinstall": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "concurrently \"npm --prefix server start\" \"npm --prefix client start\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
